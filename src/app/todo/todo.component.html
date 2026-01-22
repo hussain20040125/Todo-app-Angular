@@ -1,0 +1,31 @@
+<div class="todo-container  h-screen p-4 bg-gray-100 flex flex-col justify-start items-center">
+    <div class="flex justify-between items-center w-full rounded">
+
+            <h2 class="text-2xl font-bold mb-10">My Todo List</h2>
+        
+        <!-- <button class="bg-green-500 px-2 py-1 rounded" (click)="addTodo()">Add Todo</button> -->
+    </div>
+    
+    <div class="input-section">
+        <!-- <input 
+            type="text" 
+            placeholderf="Add a new todo..."
+            [(ngModel)]="newTodo"
+            (keyup.enter)="addTodo()"> -->
+        <!-- <button (click)="addTodo()">Add</button> -->
+    </div>
+<table class="todo-table w-full mb-6  border-collapse">
+    <thead>
+        <th>Title</th>
+        <th>Description</th>
+        <!-- <th>Actions</th> -->
+    </thead>
+    <tbody class="">
+        @for (item of data; track $index) {
+            <app-todo-item [item]="item"></app-todo-item>
+           
+        }
+    </tbody>
+</table>
+</div>
+
